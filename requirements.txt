@@ -124,7 +124,7 @@ tiktoken==0.8.0
 tokenizers==0.20.4
 torch==2.5.1
 tqdm==4.67.1
-transformers==4.46.3
+transformers==4.53.0
 typer==0.13.1
 typing_extensions==4.12.2
 tzdata==2024.2
